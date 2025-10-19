@@ -24,9 +24,9 @@ Welcome to my GitHub profile!
 
 ## 📫 Let’s Connect
 
+- [Tiktok](#) <!-- https://www.tiktok.com/@cyberghost10x -->
 - [Portfolio Website](#) <!-- Replace with your URL -->
 - [LinkedIn](#) <!-- Replace with your LinkedIn -->
-- [Tiktok](#) <!-- https://www.tiktok.com/@cyberghost10x -->
 
 ## ⚡ Fun Facts
 
